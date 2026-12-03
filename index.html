@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FBF8F3">
+  <title>Твой подарок от Юлии</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="settings.js"></script>
+  <script defer src="wheel.js"></script>
+</head>
+<body>
+  <main>
+    <div class="brand"><span class="star" aria-hidden="true">✦</span><span id="brand"></span></div>
+    <header>
+      <p class="location" id="location"></p>
+      <h1 id="title"></h1>
+      <p class="intro" id="intro"></p>
+    </header>
+    <div class="stage">
+      <span class="ornament ornament-left" aria-hidden="true">✧</span>
+      <span class="ornament ornament-right" aria-hidden="true">✧</span>
+      <canvas id="wheel" width="920" height="920" role="img"></canvas>
+      <span class="hub" aria-hidden="true">✦</span>
+      <span class="pointer" aria-hidden="true"></span>
+    </div>
+    <button class="primary spin" id="spin" type="button"><span aria-hidden="true">✦</span><span id="spin-label">Крутить колесо</span></button>
+    <section class="result" id="result" hidden aria-labelledby="gift-title">
+      <p class="eyebrow">Тебе выпало</p>
+      <h2 id="gift-title" tabindex="-1"></h2>
+      <p id="terms"></p>
+      <div class="actions">
+        <a class="primary" id="claim" target="_blank" rel="noopener noreferrer" hidden>Забрать подарок</a>
+        <button id="copy" type="button">Скопировать сообщение</button>
+      </div>
+      <textarea id="message" rows="3" readonly aria-label="Сообщение мастеру" hidden></textarea>
+      <p id="status" role="status"></p>
+    </section>
+    <section class="reels" id="reels" hidden aria-label="Настройки для съёмки">
+      <label for="sector">Сектор для съёмки Reels</label>
+      <div><select id="sector"></select><button id="clean" type="button">Чистый кадр</button></div>
+      <p>Выбери подарок и включи запись экрана. В чистом кадре панель скрыта. Нажми Esc или коснись имени мастера, чтобы её вернуть.</p>
+    </section>
+    <footer><span aria-hidden="true">✧</span> Демо-версия</footer>
+  </main>
+</body>
+</html>
